@@ -1,0 +1,39 @@
+# Poker JARVIS - Python Dependencies
+
+# Core dependencies
+numpy>=1.24.0
+mss>=9.0.0
+
+# Computer Vision
+opencv-python>=4.8.0
+
+# OCR
+paddleocr>=2.7.0
+paddlepaddle>=2.5.0
+
+# Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0  # YOLOv8
+
+# API Framework
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.0.0
+
+# Data & Caching
+redis>=5.0.0
+pyyaml>=6.0.0
+
+# UI (choose one)
+PyQt6>=6.6.0
+# OR
+# electron (requires Node.js)
+
+# Utilities
+pillow>=10.0.0
+requests>=2.31.0
+
+# Development
+pytest>=7.4.0
+black>=23.0.0

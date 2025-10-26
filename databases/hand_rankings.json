@@ -1,0 +1,1010 @@
+{
+  "AA": {
+    "rank": 1,
+    "equity_vs_random": 85.3,
+    "category": "premium",
+    "description": "Pocket Aces - the best starting hand in Hold'em"
+  },
+  "KK": {
+    "rank": 2,
+    "equity_vs_random": 82.4,
+    "category": "premium",
+    "description": "Pocket Kings - second best starting hand"
+  },
+  "QQ": {
+    "rank": 3,
+    "equity_vs_random": 79.9,
+    "category": "premium",
+    "description": "Pocket Queens - strong premium pair"
+  },
+  "JJ": {
+    "rank": 4,
+    "equity_vs_random": 77.5,
+    "category": "premium",
+    "description": "Pocket Jacks - premium pair"
+  },
+  "AKs": {
+    "rank": 5,
+    "equity_vs_random": 67.0,
+    "category": "premium",
+    "description": "Ace-King suited - best non-pair hand"
+  },
+  "TT": {
+    "rank": 6,
+    "equity_vs_random": 75.1,
+    "category": "premium",
+    "description": "Pocket Tens - strong pair"
+  },
+  "AQs": {
+    "rank": 7,
+    "equity_vs_random": 66.1,
+    "category": "premium",
+    "description": "Ace-Queen suited - strong suited connector"
+  },
+  "AKo": {
+    "rank": 8,
+    "equity_vs_random": 65.4,
+    "category": "premium",
+    "description": "Ace-King offsuit - strong broadway hand"
+  },
+  "AJs": {
+    "rank": 9,
+    "equity_vs_random": 65.4,
+    "category": "strong",
+    "description": "Ace-Jack suited - strong suited ace"
+  },
+  "KQs": {
+    "rank": 10,
+    "equity_vs_random": 63.4,
+    "category": "strong",
+    "description": "King-Queen suited - strong broadway suited"
+  },
+  "99": {
+    "rank": 11,
+    "equity_vs_random": 72.1,
+    "category": "strong",
+    "description": "Pocket Nines - medium-strong pair"
+  },
+  "ATs": {
+    "rank": 12,
+    "equity_vs_random": 64.7,
+    "category": "strong",
+    "description": "Ace-Ten suited - suited broadway"
+  },
+  "AQo": {
+    "rank": 13,
+    "equity_vs_random": 64.5,
+    "category": "strong",
+    "description": "Ace-Queen offsuit - strong ace"
+  },
+  "KJs": {
+    "rank": 14,
+    "equity_vs_random": 62.8,
+    "category": "strong",
+    "description": "King-Jack suited - suited broadway"
+  },
+  "88": {
+    "rank": 15,
+    "equity_vs_random": 69.1,
+    "category": "strong",
+    "description": "Pocket Eights - medium pair"
+  },
+  "QJs": {
+    "rank": 16,
+    "equity_vs_random": 62.4,
+    "category": "strong",
+    "description": "Queen-Jack suited - suited connectors"
+  },
+  "KTs": {
+    "rank": 17,
+    "equity_vs_random": 62.0,
+    "category": "strong",
+    "description": "King-Ten suited - suited broadway"
+  },
+  "AJo": {
+    "rank": 18,
+    "equity_vs_random": 63.6,
+    "category": "strong",
+    "description": "Ace-Jack offsuit - strong ace"
+  },
+  "77": {
+    "rank": 19,
+    "equity_vs_random": 66.2,
+    "category": "strong",
+    "description": "Pocket Sevens - medium pair"
+  },
+  "KQo": {
+    "rank": 20,
+    "equity_vs_random": 61.4,
+    "category": "strong",
+    "description": "King-Queen offsuit - broadway hand"
+  },
+  "A9s": {
+    "rank": 21,
+    "equity_vs_random": 62.8,
+    "category": "playable",
+    "description": "Ace-Nine suited - suited ace"
+  },
+  "QTs": {
+    "rank": 22,
+    "equity_vs_random": 61.4,
+    "category": "playable",
+    "description": "Queen-Ten suited - suited connectors"
+  },
+  "KJo": {
+    "rank": 23,
+    "equity_vs_random": 60.9,
+    "category": "playable",
+    "description": "King-Jack offsuit - broadway hand"
+  },
+  "66": {
+    "rank": 24,
+    "equity_vs_random": 63.3,
+    "category": "playable",
+    "description": "Pocket Sixes - small-medium pair"
+  },
+  "JTs": {
+    "rank": 25,
+    "equity_vs_random": 60.9,
+    "category": "playable",
+    "description": "Jack-Ten suited - suited connectors"
+  },
+  "A8s": {
+    "rank": 26,
+    "equity_vs_random": 62.1,
+    "category": "playable",
+    "description": "Ace-Eight suited - suited ace"
+  },
+  "QJo": {
+    "rank": 27,
+    "equity_vs_random": 60.4,
+    "category": "playable",
+    "description": "Queen-Jack offsuit - broadway connectors"
+  },
+  "55": {
+    "rank": 28,
+    "equity_vs_random": 60.4,
+    "category": "playable",
+    "description": "Pocket Fives - small pair"
+  },
+  "A7s": {
+    "rank": 29,
+    "equity_vs_random": 61.4,
+    "category": "playable",
+    "description": "Ace-Seven suited - suited ace"
+  },
+  "KTo": {
+    "rank": 30,
+    "equity_vs_random": 60.1,
+    "category": "playable",
+    "description": "King-Ten offsuit - broadway hand"
+  },
+  "A5s": {
+    "rank": 31,
+    "equity_vs_random": 61.7,
+    "category": "playable",
+    "description": "Ace-Five suited - suited wheel ace"
+  },
+  "A6s": {
+    "rank": 32,
+    "equity_vs_random": 61.1,
+    "category": "playable",
+    "description": "Ace-Six suited - suited ace"
+  },
+  "44": {
+    "rank": 33,
+    "equity_vs_random": 57.5,
+    "category": "playable",
+    "description": "Pocket Fours - small pair"
+  },
+  "A4s": {
+    "rank": 34,
+    "equity_vs_random": 60.8,
+    "category": "playable",
+    "description": "Ace-Four suited - suited wheel ace"
+  },
+  "QTo": {
+    "rank": 35,
+    "equity_vs_random": 59.4,
+    "category": "playable",
+    "description": "Queen-Ten offsuit - broadway connectors"
+  },
+  "A3s": {
+    "rank": 36,
+    "equity_vs_random": 60.4,
+    "category": "playable",
+    "description": "Ace-Three suited - suited wheel ace"
+  },
+  "JTo": {
+    "rank": 37,
+    "equity_vs_random": 59.1,
+    "category": "playable",
+    "description": "Jack-Ten offsuit - connectors"
+  },
+  "33": {
+    "rank": 38,
+    "equity_vs_random": 54.7,
+    "category": "playable",
+    "description": "Pocket Threes - small pair"
+  },
+  "A2s": {
+    "rank": 39,
+    "equity_vs_random": 60.1,
+    "category": "playable",
+    "description": "Ace-Deuce suited - suited wheel ace"
+  },
+  "K9s": {
+    "rank": 40,
+    "equity_vs_random": 59.8,
+    "category": "playable",
+    "description": "King-Nine suited - suited king"
+  },
+  "A9o": {
+    "rank": 41,
+    "equity_vs_random": 60.8,
+    "category": "playable",
+    "description": "Ace-Nine offsuit - weak ace"
+  },
+  "22": {
+    "rank": 42,
+    "equity_vs_random": 51.9,
+    "category": "playable",
+    "description": "Pocket Deuces - smallest pair"
+  },
+  "K8s": {
+    "rank": 43,
+    "equity_vs_random": 58.8,
+    "category": "marginal",
+    "description": "King-Eight suited - suited king"
+  },
+  "Q9s": {
+    "rank": 44,
+    "equity_vs_random": 59.1,
+    "category": "marginal",
+    "description": "Queen-Nine suited - suited queen"
+  },
+  "J9s": {
+    "rank": 45,
+    "equity_vs_random": 58.8,
+    "category": "marginal",
+    "description": "Jack-Nine suited - suited connectors"
+  },
+  "A8o": {
+    "rank": 46,
+    "equity_vs_random": 60.1,
+    "category": "marginal",
+    "description": "Ace-Eight offsuit - weak ace"
+  },
+  "K7s": {
+    "rank": 47,
+    "equity_vs_random": 58.1,
+    "category": "marginal",
+    "description": "King-Seven suited - suited king"
+  },
+  "T9s": {
+    "rank": 48,
+    "equity_vs_random": 58.4,
+    "category": "marginal",
+    "description": "Ten-Nine suited - suited connectors"
+  },
+  "A7o": {
+    "rank": 49,
+    "equity_vs_random": 59.4,
+    "category": "marginal",
+    "description": "Ace-Seven offsuit - weak ace"
+  },
+  "K6s": {
+    "rank": 50,
+    "equity_vs_random": 57.5,
+    "category": "marginal",
+    "description": "King-Six suited - suited king"
+  },
+  "Q8s": {
+    "rank": 51,
+    "equity_vs_random": 58.1,
+    "category": "marginal",
+    "description": "Queen-Eight suited - suited queen"
+  },
+  "A5o": {
+    "rank": 52,
+    "equity_vs_random": 59.7,
+    "category": "marginal",
+    "description": "Ace-Five offsuit - wheel ace"
+  },
+  "J8s": {
+    "rank": 53,
+    "equity_vs_random": 57.8,
+    "category": "marginal",
+    "description": "Jack-Eight suited - suited jack"
+  },
+  "A6o": {
+    "rank": 54,
+    "equity_vs_random": 59.1,
+    "category": "marginal",
+    "description": "Ace-Six offsuit - weak ace"
+  },
+  "K5s": {
+    "rank": 55,
+    "equity_vs_random": 56.8,
+    "category": "marginal",
+    "description": "King-Five suited - suited king"
+  },
+  "98s": {
+    "rank": 56,
+    "equity_vs_random": 57.5,
+    "category": "marginal",
+    "description": "Nine-Eight suited - suited connectors"
+  },
+  "A4o": {
+    "rank": 57,
+    "equity_vs_random": 58.8,
+    "category": "marginal",
+    "description": "Ace-Four offsuit - wheel ace"
+  },
+  "T8s": {
+    "rank": 58,
+    "equity_vs_random": 57.1,
+    "category": "marginal",
+    "description": "Ten-Eight suited - suited connectors"
+  },
+  "Q7s": {
+    "rank": 59,
+    "equity_vs_random": 57.1,
+    "category": "marginal",
+    "description": "Queen-Seven suited - suited queen"
+  },
+  "K9o": {
+    "rank": 60,
+    "equity_vs_random": 57.8,
+    "category": "marginal",
+    "description": "King-Nine offsuit - weak king"
+  },
+  "A3o": {
+    "rank": 61,
+    "equity_vs_random": 58.4,
+    "category": "marginal",
+    "description": "Ace-Three offsuit - wheel ace"
+  },
+  "K4s": {
+    "rank": 62,
+    "equity_vs_random": 56.1,
+    "category": "marginal",
+    "description": "King-Four suited - suited king"
+  },
+  "J7s": {
+    "rank": 63,
+    "equity_vs_random": 56.5,
+    "category": "marginal",
+    "description": "Jack-Seven suited - suited jack"
+  },
+  "Q9o": {
+    "rank": 64,
+    "equity_vs_random": 57.1,
+    "category": "marginal",
+    "description": "Queen-Nine offsuit - weak queen"
+  },
+  "A2o": {
+    "rank": 65,
+    "equity_vs_random": 58.1,
+    "category": "marginal",
+    "description": "Ace-Deuce offsuit - wheel ace"
+  },
+  "Q6s": {
+    "rank": 66,
+    "equity_vs_random": 56.5,
+    "category": "marginal",
+    "description": "Queen-Six suited - suited queen"
+  },
+  "87s": {
+    "rank": 67,
+    "equity_vs_random": 56.5,
+    "category": "marginal",
+    "description": "Eight-Seven suited - suited connectors"
+  },
+  "K8o": {
+    "rank": 68,
+    "equity_vs_random": 56.8,
+    "category": "weak",
+    "description": "King-Eight offsuit - weak king"
+  },
+  "97s": {
+    "rank": 69,
+    "equity_vs_random": 56.1,
+    "category": "weak",
+    "description": "Nine-Seven suited - suited connectors"
+  },
+  "J9o": {
+    "rank": 70,
+    "equity_vs_random": 56.8,
+    "category": "weak",
+    "description": "Jack-Nine offsuit - weak jack"
+  },
+  "K3s": {
+    "rank": 71,
+    "equity_vs_random": 55.5,
+    "category": "weak",
+    "description": "King-Three suited - suited king"
+  },
+  "T7s": {
+    "rank": 72,
+    "equity_vs_random": 56.1,
+    "category": "weak",
+    "description": "Ten-Seven suited - suited connectors"
+  },
+  "Q5s": {
+    "rank": 73,
+    "equity_vs_random": 55.8,
+    "category": "weak",
+    "description": "Queen-Five suited - suited queen"
+  },
+  "K7o": {
+    "rank": 74,
+    "equity_vs_random": 56.1,
+    "category": "weak",
+    "description": "King-Seven offsuit - weak king"
+  },
+  "J6s": {
+    "rank": 75,
+    "equity_vs_random": 55.5,
+    "category": "weak",
+    "description": "Jack-Six suited - suited jack"
+  },
+  "86s": {
+    "rank": 76,
+    "equity_vs_random": 55.5,
+    "category": "weak",
+    "description": "Eight-Six suited - suited connectors"
+  },
+  "Q8o": {
+    "rank": 77,
+    "equity_vs_random": 56.1,
+    "category": "weak",
+    "description": "Queen-Eight offsuit - weak queen"
+  },
+  "T9o": {
+    "rank": 78,
+    "equity_vs_random": 56.5,
+    "category": "weak",
+    "description": "Ten-Nine offsuit - connectors"
+  },
+  "K2s": {
+    "rank": 79,
+    "equity_vs_random": 54.8,
+    "category": "weak",
+    "description": "King-Deuce suited - suited king"
+  },
+  "Q4s": {
+    "rank": 80,
+    "equity_vs_random": 55.1,
+    "category": "weak",
+    "description": "Queen-Four suited - suited queen"
+  },
+  "96s": {
+    "rank": 81,
+    "equity_vs_random": 55.1,
+    "category": "weak",
+    "description": "Nine-Six suited - suited connectors"
+  },
+  "J5s": {
+    "rank": 82,
+    "equity_vs_random": 54.8,
+    "category": "weak",
+    "description": "Jack-Five suited - suited jack"
+  },
+  "K6o": {
+    "rank": 83,
+    "equity_vs_random": 55.5,
+    "category": "weak",
+    "description": "King-Six offsuit - weak king"
+  },
+  "76s": {
+    "rank": 84,
+    "equity_vs_random": 54.8,
+    "category": "weak",
+    "description": "Seven-Six suited - suited connectors"
+  },
+  "J8o": {
+    "rank": 85,
+    "equity_vs_random": 55.8,
+    "category": "weak",
+    "description": "Jack-Eight offsuit - weak jack"
+  },
+  "T6s": {
+    "rank": 86,
+    "equity_vs_random": 54.4,
+    "category": "weak",
+    "description": "Ten-Six suited - suited connectors"
+  },
+  "Q3s": {
+    "rank": 87,
+    "equity_vs_random": 54.4,
+    "category": "weak",
+    "description": "Queen-Three suited - suited queen"
+  },
+  "98o": {
+    "rank": 88,
+    "equity_vs_random": 55.5,
+    "category": "weak",
+    "description": "Nine-Eight offsuit - connectors"
+  },
+  "Q7o": {
+    "rank": 89,
+    "equity_vs_random": 55.1,
+    "category": "weak",
+    "description": "Queen-Seven offsuit - weak queen"
+  },
+  "K5o": {
+    "rank": 90,
+    "equity_vs_random": 54.8,
+    "category": "weak",
+    "description": "King-Five offsuit - weak king"
+  },
+  "J4s": {
+    "rank": 91,
+    "equity_vs_random": 54.1,
+    "category": "weak",
+    "description": "Jack-Four suited - suited jack"
+  },
+  "85s": {
+    "rank": 92,
+    "equity_vs_random": 54.1,
+    "category": "weak",
+    "description": "Eight-Five suited - suited connectors"
+  },
+  "T8o": {
+    "rank": 93,
+    "equity_vs_random": 55.1,
+    "category": "weak",
+    "description": "Ten-Eight offsuit - connectors"
+  },
+  "Q2s": {
+    "rank": 94,
+    "equity_vs_random": 53.8,
+    "category": "weak",
+    "description": "Queen-Deuce suited - suited queen"
+  },
+  "95s": {
+    "rank": 95,
+    "equity_vs_random": 54.1,
+    "category": "weak",
+    "description": "Nine-Five suited - suited connectors"
+  },
+  "J7o": {
+    "rank": 96,
+    "equity_vs_random": 54.4,
+    "category": "weak",
+    "description": "Jack-Seven offsuit - weak jack"
+  },
+  "T5s": {
+    "rank": 97,
+    "equity_vs_random": 53.8,
+    "category": "weak",
+    "description": "Ten-Five suited - suited connectors"
+  },
+  "65s": {
+    "rank": 98,
+    "equity_vs_random": 53.8,
+    "category": "weak",
+    "description": "Six-Five suited - suited connectors"
+  },
+  "K4o": {
+    "rank": 99,
+    "equity_vs_random": 54.1,
+    "category": "weak",
+    "description": "King-Four offsuit - weak king"
+  },
+  "Q6o": {
+    "rank": 100,
+    "equity_vs_random": 54.4,
+    "category": "weak",
+    "description": "Queen-Six offsuit - weak queen"
+  },
+  "J3s": {
+    "rank": 101,
+    "equity_vs_random": 53.4,
+    "category": "weak",
+    "description": "Jack-Three suited - suited jack"
+  },
+  "87o": {
+    "rank": 102,
+    "equity_vs_random": 54.4,
+    "category": "weak",
+    "description": "Eight-Seven offsuit - connectors"
+  },
+  "75s": {
+    "rank": 103,
+    "equity_vs_random": 53.4,
+    "category": "weak",
+    "description": "Seven-Five suited - suited connectors"
+  },
+  "T4s": {
+    "rank": 104,
+    "equity_vs_random": 53.1,
+    "category": "weak",
+    "description": "Ten-Four suited - suited connectors"
+  },
+  "94s": {
+    "rank": 105,
+    "equity_vs_random": 53.4,
+    "category": "weak",
+    "description": "Nine-Four suited - suited connectors"
+  },
+  "K3o": {
+    "rank": 106,
+    "equity_vs_random": 53.4,
+    "category": "weak",
+    "description": "King-Three offsuit - weak king"
+  },
+  "J6o": {
+    "rank": 107,
+    "equity_vs_random": 53.4,
+    "category": "weak",
+    "description": "Jack-Six offsuit - weak jack"
+  },
+  "97o": {
+    "rank": 108,
+    "equity_vs_random": 54.1,
+    "category": "weak",
+    "description": "Nine-Seven offsuit - connectors"
+  },
+  "J2s": {
+    "rank": 109,
+    "equity_vs_random": 52.8,
+    "category": "weak",
+    "description": "Jack-Deuce suited - suited jack"
+  },
+  "Q5o": {
+    "rank": 110,
+    "equity_vs_random": 53.8,
+    "category": "weak",
+    "description": "Queen-Five offsuit - weak queen"
+  },
+  "T7o": {
+    "rank": 111,
+    "equity_vs_random": 54.1,
+    "category": "weak",
+    "description": "Ten-Seven offsuit - connectors"
+  },
+  "84s": {
+    "rank": 112,
+    "equity_vs_random": 52.8,
+    "category": "weak",
+    "description": "Eight-Four suited - suited connectors"
+  },
+  "64s": {
+    "rank": 113,
+    "equity_vs_random": 52.8,
+    "category": "weak",
+    "description": "Six-Four suited - suited connectors"
+  },
+  "86o": {
+    "rank": 114,
+    "equity_vs_random": 53.4,
+    "category": "weak",
+    "description": "Eight-Six offsuit - connectors"
+  },
+  "T3s": {
+    "rank": 115,
+    "equity_vs_random": 52.4,
+    "category": "weak",
+    "description": "Ten-Three suited - suited connectors"
+  },
+  "93s": {
+    "rank": 116,
+    "equity_vs_random": 52.8,
+    "category": "weak",
+    "description": "Nine-Three suited - suited connectors"
+  },
+  "K2o": {
+    "rank": 117,
+    "equity_vs_random": 52.8,
+    "category": "weak",
+    "description": "King-Deuce offsuit - weak king"
+  },
+  "74s": {
+    "rank": 118,
+    "equity_vs_random": 52.4,
+    "category": "weak",
+    "description": "Seven-Four suited - suited connectors"
+  },
+  "Q4o": {
+    "rank": 119,
+    "equity_vs_random": 53.1,
+    "category": "weak",
+    "description": "Queen-Four offsuit - weak queen"
+  },
+  "96o": {
+    "rank": 120,
+    "equity_vs_random": 53.1,
+    "category": "weak",
+    "description": "Nine-Six offsuit - connectors"
+  },
+  "J5o": {
+    "rank": 121,
+    "equity_vs_random": 52.8,
+    "category": "weak",
+    "description": "Jack-Five offsuit - weak jack"
+  },
+  "T2s": {
+    "rank": 122,
+    "equity_vs_random": 51.8,
+    "category": "weak",
+    "description": "Ten-Deuce suited - suited connectors"
+  },
+  "54s": {
+    "rank": 123,
+    "equity_vs_random": 52.4,
+    "category": "weak",
+    "description": "Five-Four suited - suited connectors"
+  },
+  "83s": {
+    "rank": 124,
+    "equity_vs_random": 52.1,
+    "category": "weak",
+    "description": "Eight-Three suited - suited connectors"
+  },
+  "92s": {
+    "rank": 125,
+    "equity_vs_random": 52.1,
+    "category": "weak",
+    "description": "Nine-Deuce suited - suited connectors"
+  },
+  "76o": {
+    "rank": 126,
+    "equity_vs_random": 52.8,
+    "category": "weak",
+    "description": "Seven-Six offsuit - connectors"
+  },
+  "73s": {
+    "rank": 127,
+    "equity_vs_random": 51.8,
+    "category": "weak",
+    "description": "Seven-Three suited - suited connectors"
+  },
+  "Q3o": {
+    "rank": 128,
+    "equity_vs_random": 52.4,
+    "category": "weak",
+    "description": "Queen-Three offsuit - weak queen"
+  },
+  "J4o": {
+    "rank": 129,
+    "equity_vs_random": 52.1,
+    "category": "weak",
+    "description": "Jack-Four offsuit - weak jack"
+  },
+  "T6o": {
+    "rank": 130,
+    "equity_vs_random": 52.4,
+    "category": "weak",
+    "description": "Ten-Six offsuit - connectors"
+  },
+  "63s": {
+    "rank": 131,
+    "equity_vs_random": 51.8,
+    "category": "weak",
+    "description": "Six-Three suited - suited connectors"
+  },
+  "85o": {
+    "rank": 132,
+    "equity_vs_random": 52.1,
+    "category": "weak",
+    "description": "Eight-Five offsuit - connectors"
+  },
+  "82s": {
+    "rank": 133,
+    "equity_vs_random": 51.4,
+    "category": "weak",
+    "description": "Eight-Deuce suited - suited connectors"
+  },
+  "53s": {
+    "rank": 134,
+    "equity_vs_random": 51.4,
+    "category": "weak",
+    "description": "Five-Three suited - suited connectors"
+  },
+  "95o": {
+    "rank": 135,
+    "equity_vs_random": 52.1,
+    "category": "weak",
+    "description": "Nine-Five offsuit - connectors"
+  },
+  "Q2o": {
+    "rank": 136,
+    "equity_vs_random": 51.8,
+    "category": "weak",
+    "description": "Queen-Deuce offsuit - weak queen"
+  },
+  "J3o": {
+    "rank": 137,
+    "equity_vs_random": 51.4,
+    "category": "weak",
+    "description": "Jack-Three offsuit - weak jack"
+  },
+  "T5o": {
+    "rank": 138,
+    "equity_vs_random": 51.8,
+    "category": "weak",
+    "description": "Ten-Five offsuit - connectors"
+  },
+  "72s": {
+    "rank": 139,
+    "equity_vs_random": 51.1,
+    "category": "weak",
+    "description": "Seven-Deuce suited - suited connectors"
+  },
+  "65o": {
+    "rank": 140,
+    "equity_vs_random": 51.8,
+    "category": "weak",
+    "description": "Six-Five offsuit - connectors"
+  },
+  "94o": {
+    "rank": 141,
+    "equity_vs_random": 51.4,
+    "category": "weak",
+    "description": "Nine-Four offsuit - connectors"
+  },
+  "52s": {
+    "rank": 142,
+    "equity_vs_random": 50.8,
+    "category": "weak",
+    "description": "Five-Deuce suited - suited connectors"
+  },
+  "75o": {
+    "rank": 143,
+    "equity_vs_random": 51.4,
+    "category": "weak",
+    "description": "Seven-Five offsuit - connectors"
+  },
+  "T4o": {
+    "rank": 144,
+    "equity_vs_random": 51.1,
+    "category": "weak",
+    "description": "Ten-Four offsuit - connectors"
+  },
+  "J2o": {
+    "rank": 145,
+    "equity_vs_random": 50.8,
+    "category": "weak",
+    "description": "Jack-Deuce offsuit - weak jack"
+  },
+  "84o": {
+    "rank": 146,
+    "equity_vs_random": 50.8,
+    "category": "weak",
+    "description": "Eight-Four offsuit - connectors"
+  },
+  "64o": {
+    "rank": 147,
+    "equity_vs_random": 50.8,
+    "category": "weak",
+    "description": "Six-Four offsuit - connectors"
+  },
+  "62s": {
+    "rank": 148,
+    "equity_vs_random": 50.4,
+    "category": "weak",
+    "description": "Six-Deuce suited - suited connectors"
+  },
+  "93o": {
+    "rank": 149,
+    "equity_vs_random": 50.8,
+    "category": "weak",
+    "description": "Nine-Three offsuit - connectors"
+  },
+  "T3o": {
+    "rank": 150,
+    "equity_vs_random": 50.4,
+    "category": "weak",
+    "description": "Ten-Three offsuit - connectors"
+  },
+  "43s": {
+    "rank": 151,
+    "equity_vs_random": 50.4,
+    "category": "weak",
+    "description": "Four-Three suited - suited connectors"
+  },
+  "74o": {
+    "rank": 152,
+    "equity_vs_random": 50.4,
+    "category": "weak",
+    "description": "Seven-Four offsuit - connectors"
+  },
+  "54o": {
+    "rank": 153,
+    "equity_vs_random": 50.4,
+    "category": "weak",
+    "description": "Five-Four offsuit - connectors"
+  },
+  "T2o": {
+    "rank": 154,
+    "equity_vs_random": 49.8,
+    "category": "weak",
+    "description": "Ten-Deuce offsuit - connectors"
+  },
+  "83o": {
+    "rank": 155,
+    "equity_vs_random": 50.1,
+    "category": "weak",
+    "description": "Eight-Three offsuit - connectors"
+  },
+  "92o": {
+    "rank": 156,
+    "equity_vs_random": 50.1,
+    "category": "weak",
+    "description": "Nine-Deuce offsuit - connectors"
+  },
+  "42s": {
+    "rank": 157,
+    "equity_vs_random": 49.8,
+    "category": "weak",
+    "description": "Four-Deuce suited - suited connectors"
+  },
+  "73o": {
+    "rank": 158,
+    "equity_vs_random": 49.8,
+    "category": "weak",
+    "description": "Seven-Three offsuit - connectors"
+  },
+  "63o": {
+    "rank": 159,
+    "equity_vs_random": 49.8,
+    "category": "weak",
+    "description": "Six-Three offsuit - connectors"
+  },
+  "53o": {
+    "rank": 160,
+    "equity_vs_random": 49.4,
+    "category": "weak",
+    "description": "Five-Three offsuit - connectors"
+  },
+  "82o": {
+    "rank": 161,
+    "equity_vs_random": 49.4,
+    "category": "weak",
+    "description": "Eight-Deuce offsuit - connectors"
+  },
+  "32s": {
+    "rank": 162,
+    "equity_vs_random": 49.4,
+    "category": "weak",
+    "description": "Three-Deuce suited - suited connectors"
+  },
+  "72o": {
+    "rank": 163,
+    "equity_vs_random": 49.1,
+    "category": "weak",
+    "description": "Seven-Deuce offsuit - worst starting hand"
+  },
+  "52o": {
+    "rank": 164,
+    "equity_vs_random": 48.8,
+    "category": "weak",
+    "description": "Five-Deuce offsuit - very weak hand"
+  },
+  "62o": {
+    "rank": 165,
+    "equity_vs_random": 48.4,
+    "category": "weak",
+    "description": "Six-Deuce offsuit - very weak hand"
+  },
+  "43o": {
+    "rank": 166,
+    "equity_vs_random": 48.4,
+    "category": "weak",
+    "description": "Four-Three offsuit - very weak hand"
+  },
+  "42o": {
+    "rank": 167,
+    "equity_vs_random": 47.8,
+    "category": "weak",
+    "description": "Four-Deuce offsuit - very weak hand"
+  },
+  "32o": {
+    "rank": 168,
+    "equity_vs_random": 47.4,
+    "category": "weak",
+    "description": "Three-Deuce offsuit - second worst hand"
+  }
+}
